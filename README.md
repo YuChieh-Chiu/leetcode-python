@@ -1,7 +1,7 @@
 # LeetCode x Python
 
 ![Python](https://img.shields.io/badge/Language-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![LeetCode](https://img.shields.io/badge/Solved-213-FFA116?style=flat-square&logo=leetcode)
+![LeetCode](https://img.shields.io/badge/Solved-214-FFA116?style=flat-square&logo=leetcode)
 
 > 這是我的 **PYTHON** LeetCode 解題紀錄庫
 
@@ -12,9 +12,9 @@
 | 難度 Level | 題數 Count |
 | :--- | :---: |
 | 🟢 **Easy** | 109 |
-| 🟡 **Medium** | 100 |
+| 🟡 **Medium** | 101 |
 | 🔴 **Hard** | 4 |
-| **Total** | **213** |
+| **Total** | **214** |
 
 ---
 
@@ -32,7 +32,7 @@
 `Backtracking`、`Binary Search`、`Bit Manipulation`、`Breadth-First Search`、`Depth-First Search`、`Divide and Conquer`、`Dynamic Programming`、`Enumeration`、`Greedy`、`Hash Function`、`Memoization`、`Prefix Sum`、`Recursion`、`Rolling Hash`、`Sorting`、`Sqrt Decomposition`、`Sliding Window`、`Two Pointers`、`Union Find`、`Counting Sort`
 
 ### 🔢 Math & Logic
-`Bracket Sequences`、`Math`、`Geometry`、`Number Theory`、`Brainteaser`、`Counting`、`Simulation`、`String Matching`、`Mid Level`
+`Bracket Sequences`、`Combinatorics`、`Math`、`Geometry`、`Number Theory`、`Brainteaser`、`Counting`、`Simulation`、`String Matching`、`Mid Level`、`Least Common Multiple`、`Euclidean Algorithm`、`Greatest Common Divisor`、`Inclusion-Exclusion Principle`
 
 ### 🏆 Contest Records
 * **Biweekly:** `15`, `27`, `44`, `53`, `56`, `70`, `71`, `97`, `112`, `116`, `166`, `169`, `185`
